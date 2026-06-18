@@ -1,0 +1,48 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+span {
+    color: red;
+}
+
+#progressBar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 6px;
+    background: green;
+    width: 0%;
+}
+
+.tab-content {
+    padding: 20px;
+    border: 1px solid black;
+}
+
+.tooltip {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.tooltip .tooltiptext {
+    visibility: hidden;
+    background: black;
+    color: white;
+    padding: 5px;
+    position: absolute;
+    top: 25px;
+}
+
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+}
+
+#dragList li {
+    padding: 10px;
+    margin: 5px;
+    background: lightgray;
+    cursor: move;
+}
